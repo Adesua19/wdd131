@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Review Confirmation | WDD 131</title>
+    <meta name="description"
+        content="Confirmation page showing your submitted product review and total reviews completed.">
+    <meta name="author" content="Effodu Leonie Adesua">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/form.css">
+    <script src="scripts/review.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Thank You for Your Review</h1>
+    </header>
+
+    <main>
+        <section class="confirmation-card" aria-live="polite">
+            <h2>Review Submitted</h2>
+            <p id="review-count-msg">Total reviews completed: 0</p>
+            <dl id="submitted-details" class="summary-list"></dl>
+            <p class="back-link-wrap"><a href="form.html" class="back-link">Submit Another Review</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear">2026</span> Effodu Leonie Adesua | Nigeria</p>
+        <p id="lastModified"></p>
+    </footer>
+</body>
+
+</html>
